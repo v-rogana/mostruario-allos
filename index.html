@@ -1056,7 +1056,7 @@ fetch("media/manifest.json").then(r => r.ok ? r.json() : {}).then(m => {
 try { const a = localStorage.getItem(LS + "-aba"); if (a && a !== "resultado" && document.getElementById("sec-" + a)) irPara(a); } catch (e) {}
 
 /* ===================== cadastro (nome, sexo, idade) ===================== */
-const API = ""; // endereço do script da planilha (Google Apps Script)
+const API = "https://script.google.com/macros/s/AKfycbxIdyHu0QmrPJ-dd3j0dRc_mm01nNQ8DO9voUcWHz2OGvCJp8LVJVvjzm5mrjNTnmgTQQ/exec"; // script da planilha (Google Apps Script, conta da Allos)
 const LSP = "mostruario-allos-perfil";
 let perfil = null;
 try { perfil = JSON.parse(localStorage.getItem(LSP) || "null"); } catch (e) {}
