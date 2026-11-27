@@ -426,6 +426,34 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
   .ficha::before{width:56px;height:18px;left:calc(50% - 28px + var(--fx,0px))}
   .contagem{font-size:56px}
 }
+/* abas como etapas, maiores e mais claras */
+.barra .wrap{min-height:74px}
+.abas{gap:8px}
+.aba{padding:11px 18px 11px 11px;font-size:16px;font-weight:700;color:var(--texto);border:1.5px solid var(--linha);background:var(--papel);gap:9px}
+.aba .etapa{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--tinta);color:var(--papel);font:700 13px/1 var(--f-texto)}
+.aba .n{font:600 13px/1 var(--f-texto);color:var(--texto-2);opacity:1}
+.aba[aria-selected="true"]{border-color:var(--tinta);color:var(--papel)}
+.aba[aria-selected="true"] .etapa{background:var(--ouro-claro);color:var(--tinta)}
+.aba[aria-selected="true"] .n{color:var(--ouro-claro)}
+.aba.feita .n{color:var(--sim);font-size:15px}
+.aba[aria-selected="true"].feita .n{color:#8fe0a8}
+.aba:not([aria-selected="true"]):hover{border-color:var(--teal);color:var(--teal)}
+.seguir{margin-top:40px;padding:34px 16px 10px;border-top:1px dashed var(--linha);display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.seguir p{margin:0;font:400 34px/1 var(--f-display);text-transform:uppercase;color:var(--tinta)}
+.seguir span{color:var(--texto-2);font-size:15px;max-width:46ch}
+.ir{display:inline-flex;align-items:center;gap:12px;border:0;border-radius:999px;background:var(--tinta);color:var(--papel);padding:17px 28px;font-size:17px;font-weight:700;
+  box-shadow:0 14px 26px -14px rgba(1,44,43,.7);transition:transform .3s var(--mola),box-shadow .3s}
+.ir span{display:inline-block;transition:transform .3s var(--mola)}
+.ir:hover{transform:translateY(-3px);box-shadow:0 20px 30px -16px rgba(1,44,43,.75)}
+.ir:hover span{transform:translateX(5px)}
+@media (max-width:520px){
+  .barra .wrap{min-height:62px}
+  .aba{padding:8px 11px 8px 8px;font-size:14px;gap:6px}
+  .aba .etapa{width:21px;height:21px;font-size:11px}
+  .aba .n{font-size:11.5px}
+  .seguir p{font-size:28px}
+  .ir{width:100%;justify-content:center}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.cursor{display:none}.mf{transform:rotate(var(--r))}}
 </style>
 </head>
@@ -442,7 +470,7 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
     <div class="hero" id="hero">
       <div class="hero-txt">
         <h1 class="titulo"><span class="l"><span>Mostruário</span></span><span class="l"><span>de <em>vídeos<svg class="risco" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17 C 70 6, 170 4, 296 12"/><path d="M30 21 C 120 14, 200 13, 280 17"/></svg></em></span></span><span class="l"><span>e artes</span></span></h1>
-        <p class="lead">Aqui estão os jeitos de editar vídeo e de fazer arte que a Allos já usou no Instagram, no YouTube, no TikTok, no Drive e no Canva. <strong>Marque em cada ficha se você gosta ou não daquele estilo.</strong> Não existe resposta certa: o resultado vira o nosso ponto de partida, não uma regra.</p>
+        <p class="lead">Aqui estão os jeitos de editar vídeo e de fazer arte que a Allos já usou no Instagram, no YouTube, no TikTok, no Drive e no Canva. <strong>São 3 etapas: vídeos, artes e detalhes.</strong> Em cada ficha, marque se você gosta ou não daquele estilo. Não existe resposta certa: o resultado vira o nosso ponto de partida, não uma regra.</p>
         <div class="legenda-marcas" aria-hidden="true">
           <span><i style="background:var(--sim)"></i>Gosto</span>
           <span><i style="background:var(--talvez)"></i>Tanto faz</span>
@@ -463,9 +491,9 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
 <nav class="barra" id="barra" aria-label="Seções">
   <div class="wrap">
     <div class="abas" role="tablist"><span class="indicador" aria-hidden="true"></span>
-      <button class="aba" role="tab" id="aba-videos" aria-controls="sec-videos" aria-selected="true" data-sec="videos">Vídeos <span class="n" id="n-videos"></span></button>
-      <button class="aba" role="tab" id="aba-artes" aria-controls="sec-artes" aria-selected="false" data-sec="artes">Artes <span class="n" id="n-artes"></span></button>
-      <button class="aba" role="tab" id="aba-ingredientes" aria-controls="sec-ingredientes" aria-selected="false" data-sec="ingredientes">Detalhes</button>
+      <button class="aba" role="tab" id="aba-videos" aria-controls="sec-videos" aria-selected="true" data-sec="videos"><span class="etapa">1</span>Vídeos <span class="n" id="n-videos"></span></button>
+      <button class="aba" role="tab" id="aba-artes" aria-controls="sec-artes" aria-selected="false" data-sec="artes"><span class="etapa">2</span>Artes <span class="n" id="n-artes"></span></button>
+      <button class="aba" role="tab" id="aba-ingredientes" aria-controls="sec-ingredientes" aria-selected="false" data-sec="ingredientes"><span class="etapa">3</span>Detalhes <span class="n" id="n-det"></span></button>
       <button class="aba" role="tab" id="aba-resultado" aria-controls="sec-resultado" aria-selected="false" data-sec="resultado" hidden>Resultado <span class="n" id="n-pessoas"></span></button>
     </div>
     <div class="eu">
@@ -487,6 +515,7 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
       </div>
     </div>
     <div class="grade" id="grade-videos"></div>
+    <div class="seguir"><p>Terminou os vídeos?</p><button type="button" class="ir" data-ir="artes">Etapa 2: as artes <span aria-hidden="true">→</span></button></div>
   </section>
 
   <section class="secao" id="sec-artes" role="tabpanel" aria-labelledby="aba-artes" hidden>
@@ -497,6 +526,7 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
       </div>
     </div>
     <div class="grade artes" id="grade-artes"></div>
+    <div class="seguir"><p>Terminou as artes?</p><button type="button" class="ir" data-ir="ingredientes">Etapa 3: os detalhes <span aria-hidden="true">→</span></button></div>
   </section>
 
   <section class="secao" id="sec-ingredientes" role="tabpanel" aria-labelledby="aba-ingredientes" hidden>
@@ -507,6 +537,7 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
       </div>
     </div>
     <div class="ingredientes" id="ingredientes"></div>
+    <div class="seguir fim"><p>Pronto, obrigado!</p><span>Suas escolhas já foram salvas. Se quiser mudar alguma, é só voltar e marcar de novo.</span></div>
   </section>
 
   <section class="secao" id="sec-resultado" role="tabpanel" aria-labelledby="aba-resultado" hidden>
@@ -773,7 +804,7 @@ function montarIngredientes() {
         lista.has(k) ? lista.delete(k) : lista.add(k);
         meu.ingredientes[eixo.id] = [...lista];
         b.setAttribute("aria-pressed", lista.has(k) ? "true" : "false");
-        salvar();
+        salvar(); progresso();
       });
       ops.appendChild(b);
     }
@@ -868,6 +899,14 @@ function progresso() {
   $("#prog-bar").style.width = (100 * n / TOTAL) + "%";
   const completo = n === TOTAL; document.querySelector(".progresso").classList.toggle("completo", completo);
   if (completo) $("#prog-txt").textContent = "Tudo marcado ✓";
+  const conta = (lista) => lista.filter(x => meu.itens[x.id]).length;
+  const det = INGREDIENTES.filter(e => (meu.ingredientes[e.id] || []).length).length;
+  [["#n-videos", "#aba-videos", conta(VIDEOS), VIDEOS.length], ["#n-artes", "#aba-artes", conta(ARTES), ARTES.length],
+   ["#n-det", "#aba-ingredientes", det, INGREDIENTES.length]].forEach(([n, a, f, t]) => {
+    const pronto = f >= t;
+    $(n).textContent = pronto ? "✓" : `${f}/${t}`;
+    $(a).classList.toggle("feita", pronto);
+  });
 }
 let salvarTimer = null, salvando = Promise.resolve(), sujo = false;
 function salvar() {
@@ -1036,6 +1075,11 @@ fetch("media/manifest.json").then(r => r.ok ? r.json() : {}).then(m => {
   manifest = Object.fromEntries(Object.entries(m || {}).map(([k, v]) => [k.toLowerCase(), v]));
 }).catch(() => {}).finally(montar);
 try { const a = localStorage.getItem(LS + "-aba"); if (a && a !== "resultado" && document.getElementById("sec-" + a)) irPara(a); } catch (e) {}
+
+document.querySelectorAll(".ir").forEach(b => b.addEventListener("click", () => {
+  irPara(b.dataset.ir);
+  scrollTo({top: document.querySelector(".barra").offsetTop, behavior: "smooth"});
+}));
 
 /* ===================== cadastro (nome, sexo, idade) ===================== */
 const API = "https://script.google.com/macros/s/AKfycbxIdyHu0QmrPJ-dd3j0dRc_mm01nNQ8DO9voUcWHz2OGvCJp8LVJVvjzm5mrjNTnmgTQQ/exec"; // script da planilha (Google Apps Script, conta da Allos)
