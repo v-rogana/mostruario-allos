@@ -1,0 +1,261 @@
+{
+  "v01": {
+    "fonte": "G:\\Meu Drive\\Backup\\Alan\\Allos Formação\\Postados\\Psicologia Geral - Aula Zero.mp4 (de 110.0s a 120.0s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v02": {
+    "fonte": "G:\\Meu Drive\\Backup\\Alan\\Salibao\\associação allos.mp4 (de 1.0s a 11.0s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v03": {
+    "fonte": "G:\\Meu Drive\\Allos   Cortes\\2. Cortes da máquina\\2026-11-02\\C0001_pare-de-dizer-entendi.mp4 (de 10.0s a 20.0s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v04": {
+    "fonte": "G:\\Meu Drive\\Backup\\Estudio Allos\\PASTA DO EDITOR\\Nicole\\Shorts Allos.mp4 (de 1.0s a 11.0s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v05": {
+    "fonte": "Shorts do YouTube u-7wH2KuWf0 e k95nfTAikN8 (miniatura e quadros automáticos hq1-hq3, pesquisa web)",
+    "tipo": "frames",
+    "n_imagens": 5,
+    "quadros": [
+      "YT u-7wH2KuWf0 hqdefault",
+      "YT u-7wH2KuWf0 hq1",
+      "YT u-7wH2KuWf0 hq2",
+      "YT u-7wH2KuWf0 hq3",
+      "YT k95nfTAikN8 hq3"
+    ]
+  },
+  "v06": {
+    "fonte": "E:\\claude\\projetos\\allos\\video-studio\\channels\\allos\\projects\\2026-11-05-pratica-baseada-em-evidencias\\entrega\\09-ele-puxa-seu-cabelo-porque-gosta-de-voce\\09-ele-puxa-seu-cabelo-porque-gosta-de-voce.mp4 (de 0.3s a 11.3s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v07": {
+    "fonte": "E:\\claude\\projetos\\allos\\video-studio\\channels\\allos\\projects\\2026-10-30-simulacao-clinica\\entrega\\01-tem-coisa-que-eu-nao-falo\\01-tem-coisa-que-eu-nao-falo.mp4 (de 9.5s a 20.5s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v08": {
+    "fonte": "E:\\claude\\projetos\\allos\\video-studio\\channels\\allos\\projects\\2026-11-16-comece-por-aqui-parte-1\\entrega\\01-entendeu-tudo-na-aula-mau-sinal\\01-entendeu-tudo-na-aula-mau-sinal.mp4 (de 0.6s a 12.6s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v09": {
+    "fonte": "E:\\claude\\projetos\\allos\\cortes-render\\c01\\renders\\c01.mp4 (de 1.5s a 12.0s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v10": {
+    "fonte": null,
+    "tipo": null,
+    "n_imagens": 0,
+    "faltando": "composition-caderno não renderiza: faltam ../work/transcript.json, ../work/probe.json e assets/video/cam.mp4 (o kit/estilos/nucleo.mjs precisa dos três para gerar o index.html); não há index.html para o hyperframes snapshot"
+  },
+  "v11": {
+    "fonte": "G:\\Meu Drive\\Allos Metricool\\psicanalise-00-divulgacao.mp4 (de 7.5s a 18.5s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v12": {
+    "fonte": "G:\\Meu Drive\\Backup\\Podcasts\\Divagando em cena\\Conteudos\\Divagando em cena\\Cortes\\ep1 - corte 1.mp4 (de 0.0s a 11.0s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v13": {
+    "fonte": "G:\\Meu Drive\\Backup\\Estudio Allos\\PASTA DO EDITOR\\Diogo\\Videos_editados\\ticket 0004\\Divertidamente e a ACT.mp4 (de 38.3s a 50.3s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v14": {
+    "fonte": "Reel instagram.com/reel/DXrb1MRDiO4 (capa e folha de quadros da pesquisa web)",
+    "tipo": "frames",
+    "n_imagens": 6,
+    "quadros": [
+      "capa IG DXrb1MRDiO4",
+      "folha R08 4s",
+      "folha R08 20s",
+      "folha R08 28s",
+      "folha R08 44s",
+      "folha R08 60s"
+    ]
+  },
+  "v15": {
+    "fonte": "Reel instagram.com/reel/DKE_PnpxV-l (capa e folha de quadros da pesquisa web)",
+    "tipo": "frames",
+    "n_imagens": 6,
+    "quadros": [
+      "capa IG DKE_PnpxV-l",
+      "folha R01 11s",
+      "folha R01 19s",
+      "folha R01 26s",
+      "folha R01 63s",
+      "folha R01 71s"
+    ]
+  },
+  "v16": {
+    "fonte": "G:\\Meu Drive\\Mídia Org (Lucas)\\Vídeos editados allan\\lv_0_20260923093937.mp4 (de 66.0s a 77.5s)",
+    "tipo": "video",
+    "n_imagens": 0
+  },
+  "v17": {
+    "fonte": "Reels instagram.com/reel/DKxdyTryBqC e /reel/DPRfdruDdLe (capas e folha de quadros da pesquisa web)",
+    "tipo": "frames",
+    "n_imagens": 6,
+    "quadros": [
+      "capa IG DKxdyTryBqC",
+      "folha R04 9s",
+      "folha R04 15s",
+      "folha R04 21s",
+      "capa IG DPRfdruDdLe",
+      "folha R04 58s"
+    ]
+  },
+  "v18": {
+    "fonte": "Canva C25 'simbolo x signo' (DAHGyYE_UFQ), miniatura da pesquisa drive-canva",
+    "tipo": "frames",
+    "n_imagens": 3,
+    "quadros": [
+      "C25 inteiro",
+      "C25 recorte de cima",
+      "C25 recorte da legenda"
+    ]
+  },
+  "a01": {
+    "fonte": [
+      "G:\\Meu Drive\\Mídia Org (Lucas)\\Fixados\\Clínica\\IMG-20260908-WA0010.jpg",
+      "G:\\Meu Drive\\Mídia Org (Lucas)\\Fixados\\Clínica\\IMG-20260908-WA0011.jpg",
+      "G:\\Meu Drive\\Mídia Org (Lucas)\\Fixados\\Clínica\\IMG-20260908-WA0012.jpg",
+      "G:\\Meu Drive\\Mídia Org (Lucas)\\Fixados\\Clínica\\IMG-20260908-WA0013.jpg"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 4
+  },
+  "a02": {
+    "fonte": [
+      "G:\\Meu Drive\\Mídia Org (Lucas)\\Posts\\Método allos - curso online\\1.png",
+      "G:\\Meu Drive\\Mídia Org (Lucas)\\Posts\\29 10 2026\\A · Calendário de mesa@2x.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\web\\thumbs\\ig_aa_Dd197okCbpW.jpg"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 3
+  },
+  "a03": {
+    "fonte": [
+      "E:\\claude\\projetos\\allos\\artes\\2026-11-19-jordy-tomura\\jordy-tomura-feed-1080x1350.jpg",
+      "E:\\Design\\1. Trabalhos design\\Clientes\\Allos\\Allos\\Posts prontos\\Heráclito\\Post feed 4 5@2x.png",
+      "E:\\Design\\1. Trabalhos design\\Clientes\\Allos\\Allos\\Posts prontos\\Live Gabriel TCC 12-11\\Slide 1.png"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 3
+  },
+  "a04": {
+    "fonte": [
+      "G:\\Meu Drive\\Allos Metricool\\carrosseis\\P1-pbe-nao-se-baseia-em-evidencias\\01.jpg",
+      "G:\\Meu Drive\\Allos Metricool\\carrosseis\\P1-pbe-nao-se-baseia-em-evidencias\\02.jpg",
+      "G:\\Meu Drive\\Allos Metricool\\carrosseis\\P1-pbe-nao-se-baseia-em-evidencias\\03.jpg",
+      "G:\\Meu Drive\\Allos Metricool\\carrosseis\\P1-pbe-nao-se-baseia-em-evidencias\\04.jpg"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 4
+  },
+  "a05": {
+    "fonte": [
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\01-intervencao.png (card 1)",
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\01-intervencao.png (card 2)",
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\01-intervencao.png (card 3)",
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\01-intervencao.png (card 4)"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 4
+  },
+  "a06": {
+    "fonte": [
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\5-maximas.png (card 1)",
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\5-maximas.png (card 2)",
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\5-maximas.png (card 3)",
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\5-maximas.png (card 4)"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 4
+  },
+  "a07": {
+    "fonte": [
+      "E:\\claude\\temp\\pesquisa-tipos\\html\\story-aula-completa.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C11-1.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C10-1.png"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 3
+  },
+  "a08": {
+    "fonte": [
+      "G:\\Meu Drive\\Backup\\Alan\\Allos Formação\\post\\1.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C13-1.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C02-1.png"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 3
+  },
+  "a09": {
+    "fonte": [
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C16-1.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C16-2.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C17-1.png"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 3
+  },
+  "a10": {
+    "fonte": [
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C18-1.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C18-2.png"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 2
+  },
+  "a11": {
+    "fonte": [
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C05-1.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C05-2.png"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 2
+  },
+  "a12": {
+    "fonte": [
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C07-1.png",
+      "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\drive-canva\\thumbs\\C07-2.png"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 2
+  },
+  "a13": {
+    "fonte": [
+      "E:\\claude\\temp\\pesquisa-tipos\\web\\lthumbs\\l_u4Lp6eRcZro.jpg",
+      "E:\\claude\\temp\\pesquisa-tipos\\web\\lthumbs\\l_cOcREcofUfs.jpg",
+      "E:\\claude\\temp\\pesquisa-tipos\\web\\lthumbs\\l_00_s-uH1Xv8.jpg"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 3
+  },
+  "a14": {
+    "fonte": [
+      "E:\\Design\\1. Trabalhos design\\Clientes\\Allos\\Allos\\Posts prontos\\Chamadas whatsapp\\3 Clínica@2x.png",
+      "E:\\Design\\1. Trabalhos design\\Clientes\\Allos\\Allos\\Posts prontos\\Chamadas whatsapp\\1 Chamada@2x (1).png",
+      "E:\\Design\\1. Trabalhos design\\Clientes\\Allos\\Allos\\Posts prontos\\Chamadas whatsapp\\2 Como funciona@2x (1).png"
+    ],
+    "tipo": "imagens",
+    "n_imagens": 3
+  },
+  "a15": {
+    "fonte": "E:\\claude\\projetos\\allos\\site-preferencias\\pesquisa\\web\\thumbs\\ig_aa_DeIoq90ALHC.jpg",
+    "tipo": "imagens",
+    "n_imagens": 1
+  }
+}
