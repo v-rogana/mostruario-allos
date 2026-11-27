@@ -485,12 +485,6 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
         <h2><span class="contagem" aria-hidden="true">03</span>Jeitos de editar</h2>
         <p>Passe o mouse para ver o vídeo rodar. No celular, toque para abrir com som. Cada ficha é um trecho real de um vídeo da Allos.</p>
       </div>
-      <div class="filtros" id="filtros-videos" aria-label="Filtrar por edição">
-        <button class="filtro" aria-pressed="true" data-f="todos">Todos</button>
-        <button class="filtro" aria-pressed="false" data-f="1">Edição simples</button>
-        <button class="filtro" aria-pressed="false" data-f="3">Complexa</button>
-        <button class="filtro" aria-pressed="false" data-f="pendente">Ainda não marquei</button>
-      </div>
     </div>
     <div class="grade" id="grade-videos"></div>
   </section>
@@ -500,10 +494,6 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
       <div>
         <h2><span class="contagem" aria-hidden="true">06</span>Estilos de arte</h2>
         <p>Posts, carrosséis e stories. Use as setas para ver mais peças do mesmo estilo; clique na imagem para ampliar.</p>
-      </div>
-      <div class="filtros" id="filtros-artes">
-        <button class="filtro" aria-pressed="true" data-f="todos">Todos</button>
-        <button class="filtro" aria-pressed="false" data-f="pendente">Ainda não marquei</button>
       </div>
     </div>
     <div class="grade artes" id="grade-artes"></div>
@@ -903,16 +893,8 @@ function salvar() {
 function aviso(t) { const a = $("#aviso"); a.textContent = t; a.hidden = false; }
 
 /* ===================== filtros e abas ===================== */
-function aplicarFiltros() {
-  const fv = document.querySelector("#filtros-videos [aria-pressed=true]").dataset.f;
-  document.querySelectorAll("#grade-videos .ficha").forEach(f => {
-    const ok = fv === "todos" || (fv === "pendente" ? !meu.itens[f.dataset.id] : f.dataset.ed === fv);
-    f.hidden = !ok;
-  });
-  const fa = document.querySelector("#filtros-artes [aria-pressed=true]").dataset.f;
-  document.querySelectorAll("#grade-artes .ficha").forEach(f => { f.hidden = fa === "pendente" && !!meu.itens[f.dataset.id]; });
-}
-document.querySelectorAll(".filtros").forEach(g => g.addEventListener("click", e => {
+function aplicarFiltros() {}
+[].forEach(g => g.addEventListener("click", e => {
   const b = e.target.closest(".filtro"); if (!b) return;
   g.querySelectorAll(".filtro").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
   aplicarFiltros();
