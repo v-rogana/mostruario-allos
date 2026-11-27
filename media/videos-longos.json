@@ -1,0 +1,74 @@
+{
+ "v01-1": {
+  "fonte": "G:/Meu Drive/Backup/Alan/Salibao/associação allos.mp4 (de 1s a 71s)",
+  "tipo": "video",
+  "rot": "Gravação da Associação",
+  "dur": 70
+ },
+ "v01-2": {
+  "fonte": "G:/Meu Drive/Backup/Alan/Allos Formação/Postados/Psicologia Geral - Aula Zero.mp4 (de 100s a 170s)",
+  "tipo": "video",
+  "rot": "Aula Zero, Psicologia Geral",
+  "dur": 70
+ },
+ "v01-3": {
+  "fonte": "G:/Meu Drive/Mídia Org (Lucas)/Vídeos editados allan/lv_0_20260923093937.mp4 (de 0s a 70s)",
+  "tipo": "video",
+  "rot": "Selfie-convite do estágio",
+  "dur": 70
+ },
+ "v01-4": {
+  "fonte": "G:/Meu Drive/Backup/Estudio Allos/PASTA DO EDITOR/Diogo/Videos_editados/YT Shorts/Hermenêutica 1/Circulo hermenêutico.mp4 (de 0s a 59s)",
+  "tipo": "video",
+  "rot": "Círculo hermenêutico, legenda grande",
+  "dur": 59
+ },
+ "v03-1": {
+  "fonte": "E:/claude/projetos/allos/video-studio/channels/allos/projects/2026-11-05-pratica-baseada-em-evidencias/entrega/09-ele-puxa-seu-cabelo-porque-gosta-de-voce/09-ele-puxa-seu-cabelo-porque-gosta-de-voce.mp4 (de 0s a 51s)",
+  "tipo": "video",
+  "rot": "PBE: ele puxa seu cabelo",
+  "dur": 51
+ },
+ "v03-2": {
+  "fonte": "E:/claude/projetos/allos/video-studio/channels/allos/projects/2026-10-30-simulacao-clinica/entrega/01-tem-coisa-que-eu-nao-falo/01-tem-coisa-que-eu-nao-falo.mp4 (de 0s a 70s)",
+  "tipo": "video",
+  "rot": "Simulação clínica",
+  "dur": 70
+ },
+ "v03-3": {
+  "fonte": "E:/claude/projetos/allos/video-studio/channels/allos/projects/2026-11-04-maximas-psicologicas/entrega/01-o-paciente-me-achou-machista/01-o-paciente-me-achou-machista.mp4 (de 0s a 50s)",
+  "tipo": "video",
+  "rot": "Máximas psicológicas",
+  "dur": 50
+ },
+ "v03-4": {
+  "fonte": "E:/claude/projetos/allos/video-studio/channels/allos/projects/2026-11-03-hermeneutica/entrega/01-o-amor-e-sempre-um-tropeco/01-o-amor-e-sempre-um-tropeco.mp4 (de 0s a 70s)",
+  "tipo": "video",
+  "rot": "Hermenêutica",
+  "dur": 70
+ },
+ "v04-1": {
+  "fonte": "E:/claude/projetos/allos/video-studio/channels/allos/projects/2026-11-16-comece-por-aqui-parte-1/entrega/01-entendeu-tudo-na-aula-mau-sinal/01-entendeu-tudo-na-aula-mau-sinal.mp4 (de 0s a 70s)",
+  "tipo": "video",
+  "rot": "Entendeu tudo na aula? Mau sinal",
+  "dur": 70
+ },
+ "v04-2": {
+  "fonte": "E:/claude/projetos/allos/video-studio/channels/allos/projects/2026-11-16-comece-por-aqui-parte-2/entrega/04-capricorniano-atende-melhor/04-capricorniano-atende-melhor.mp4 (de 0s a 57s)",
+  "tipo": "video",
+  "rot": "Capricorniano atende melhor?",
+  "dur": 57
+ },
+ "v04-3": {
+  "fonte": "E:/claude/projetos/allos/video-studio/channels/allos/projects/2026-11-16-criterios-do-all-os/entrega/03-coloquei-meu-paciente-dentro-do-lixo/03-coloquei-meu-paciente-dentro-do-lixo.mp4 (de 0s a 69s)",
+  "tipo": "video",
+  "rot": "Coloquei meu paciente no lixo",
+  "dur": 69
+ },
+ "v04-4": {
+  "fonte": "E:/claude/projetos/allos/video-studio/channels/allos/projects/2026-11-13-cortes-virais/entrega/04-quem-se-acha-empatico-atende-pior/04-quem-se-acha-empatico-atende-pior.mp4 (de 0s a 52s)",
+  "tipo": "video",
+  "rot": "Quem se acha empático atende pior",
+  "dur": 52
+ }
+}

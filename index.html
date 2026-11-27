@@ -583,11 +583,11 @@ dialog[open]::backdrop{animation:fundo .3s ease backwards}
 /* ===================== catálogo ===================== */
 const VIDEOS = [
  {id:"V01",nome:"A pessoa falando",desc:"Quem fala ocupa a tela, sem gráficos nem montagem. Pode ser gravado no estúdio ou no celular, com ou sem legenda.",ed:1,rosto:"Tela cheia",qtd:"~115 vídeos",onde:"Shorts e Reels de 2024–2026, Drive (Backup, pasta do editor)",
-  var:[["v02","Com legenda grande"]]},
+  var:[["v01-1","Gravação da Associação"],["v01-2","Aula Zero, Psicologia Geral"],["v01-3","Selfie-convite do estágio"],["v01-4","Círculo hermenêutico"]]},
  {id:"V03",nome:"Colagem de papel",desc:"Fundo de papel; o rosto aparece numa polaroid que cresce, encolhe e muda de lugar. Entram cartões, carimbos, ícones e balões de chat. A legenda vem numa tirinha de papel.",ed:3,rosto:"Polaroid que se move",qtd:"~135 vídeos",onde:"Máximas, Hermenêutica, PBE, Direção, Simulação clínica",selo:["Estilo atual da Formação","teal"],
-  var:[["v06","Aula"]]},
+  var:[["v03-1","PBE: ele puxa seu cabelo"],["v03-2","Simulação clínica"],["v03-3","Máximas psicológicas"],["v03-4","Hermenêutica"]]},
  {id:"V04",nome:"Tela dividida com gancho",desc:"Abre com uma frase grande em tela cheia. Depois a tela se divide: de um lado a pessoa, do outro gráficos que caem e sobem. Fotos e números entram em tela cheia.",ed:3,rosto:"Metade da tela, quadro que passeia",qtd:"25 vídeos",onde:"Cortes virais, Comece por aqui, Critérios do all_OS",
-  var:[["v08","Pessoa em cima"]]},
+  var:[["v04-1","Entendeu tudo na aula? Mau sinal"],["v04-2","Capricorniano atende melhor?"],["v04-3","Coloquei meu paciente no lixo"],["v04-4","Quem se acha empático atende pior"]]},
 ];
 const ARTES = [
  {id:"A01",nome:"Line art",desc:"Desenho de traço fino e contínuo sobre teal ou papel, com tipografia espaçada. Usado nos posts institucionais e no carrossel do estágio.",qtd:"~45 peças",onde:"Instagram @associacaoallos, Drive (Fixados, Estágio)",selo:["Peça campeã: 45 mil de alcance","coral"],grupos:[["a01","Institucional"]]},
@@ -688,7 +688,7 @@ function ficha(x, k) {
   const mostrar = () => {
     if (!video && img.src) { img.classList.remove("troca"); void img.offsetWidth; img.classList.add("troca"); }
     img.src = ms[i].jpg;
-    rot.textContent = ms.length > 1 || !video ? ms[i].rot : ""; rot.hidden = !rot.textContent;
+    rot.textContent = video ? (ms.length > 1 ? `${i + 1}/${ms.length} · ${ms[i].rot}` : "") : ms[i].rot; rot.hidden = !rot.textContent;
     if (v) { parar(); v.remove(); v = null; if (m.matches(":hover")) tocar(); }
   };
   const marcar = navegador(m, video ? ms.length : ms.length, d => { i = (i + d + ms.length) % ms.length; mostrar(); marcar(i); });
@@ -702,7 +702,7 @@ function ficha(x, k) {
     const md = el("div", "medidor");
     const s1 = el("span"); s1.append("Edição ", pontinhos(x.ed)); md.appendChild(s1);
     md.appendChild(el("span", "", x.rosto));
-    if (ms.length > 1) md.appendChild(el("span", "", `${ms.length} variações`));
+    if (ms.length > 1) md.appendChild(el("span", "", `${ms.length} vídeos, use as setas`));
     tx.appendChild(md);
   } else if (ms.length > 1) {
     const vt2 = el("button", "ver-todas"); vt2.type = "button";
@@ -841,7 +841,7 @@ function abrir(id, i0, todas) {
   const mostrar = () => {
     if (video) { midia.poster = ms[i].jpg; midia.src = ms[i].mp4; midia.play().catch(() => {}); }
     else midia.src = ms[i].jpg;
-    rot.textContent = ms[i].rot || ""; rot.hidden = !rot.textContent;
+    rot.textContent = ms[i].rot ? (ms.length > 1 ? `${i + 1}/${ms.length} · ${ms[i].rot}` : ms[i].rot) : ""; rot.hidden = !rot.textContent;
     fonte();
   };
   const marcar = navegador(palco, ms.length, d => { i = (i + d + ms.length) % ms.length; mostrar(); marcar(i); });
